@@ -1,0 +1,44 @@
+# Ignore PySpark / Spark artifacts
+artifacts/
+src/artifacts/
+data/bronze/online_retail/*.parquet
+data/silver/online_retail/*.parquet
+data/gold/online_retail/*.parquet
+
+# Ignore Python cache files
+__pycache__/
+*.pyc
+*.pyo
+*.pyd
+
+# Ignore temporary files created by OS or editors
+.DS_Store
+Thumbs.db
+*.swp
+*.swo
+*.tmp
+*.log
+
+# Ignore Jupyter checkpoints
+.ipynb_checkpoints/
+
+# Ignore other generated files
+*.crc
+*_SUCCESS
+
+# Keep folders but ignore all files inside (for empty bronze/gold/silver)
+data/bronze/*
+!data/bronze/.gitkeep
+data/silver/*
+!data/silver/.gitkeep
+data/gold/*
+!data/gold/.gitkeep
+
+# Keep project files
+!.gitignore
+!README.md
+!requirements.txt
+!notebooks/
+!src/
+!data/raw/
+!data/exports/
